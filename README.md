@@ -88,6 +88,7 @@ plt.show()
 
 ### Tabulation
 
+![WhatsApp Image 2025-12-08 at 9 50 33 PM](https://github.com/user-attachments/assets/5f068752-99cc-4ef4-923c-c80830855d7b)
 
 
 ### Output
